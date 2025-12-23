@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\leodo\\Documents\\GitHub\\Spotify\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E8BFB462-2D3F-408D-831C-6C38C0B4C111}|Spotify\\Spotify.csproj|c:\\users\\leodo\\documents\\github\\spotify\\spotify\\models\\musica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8BFB462-2D3F-408D-831C-6C38C0B4C111}|Spotify\\Spotify.csproj|solutionrelative:spotify\\models\\musica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8BFB462-2D3F-408D-831C-6C38C0B4C111}|Spotify\\Spotify.csproj|c:\\users\\leodo\\documents\\github\\spotify\\spotify\\models\\playlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8BFB462-2D3F-408D-831C-6C38C0B4C111}|Spotify\\Spotify.csproj|solutionrelative:spotify\\models\\playlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8BFB462-2D3F-408D-831C-6C38C0B4C111}|Spotify\\Spotify.csproj|c:\\users\\leodo\\documents\\github\\spotify\\spotify\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8BFB462-2D3F-408D-831C-6C38C0B4C111}|Spotify\\Spotify.csproj|solutionrelative:spotify\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8BFB462-2D3F-408D-831C-6C38C0B4C111}|Spotify\\Spotify.csproj|c:\\users\\leodo\\documents\\github\\spotify\\spotify\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8BFB462-2D3F-408D-831C-6C38C0B4C111}|Spotify\\Spotify.csproj|solutionrelative:spotify\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8BFB462-2D3F-408D-831C-6C38C0B4C111}|Spotify\\Spotify.csproj|c:\\users\\leodo\\documents\\github\\spotify\\spotify\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8BFB462-2D3F-408D-831C-6C38C0B4C111}|Spotify\\Spotify.csproj|solutionrelative:spotify\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8BFB462-2D3F-408D-831C-6C38C0B4C111}|Spotify\\Spotify.csproj|c:\\users\\leodo\\documents\\github\\spotify\\spotify\\controllers\\playlistscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8BFB462-2D3F-408D-831C-6C38C0B4C111}|Spotify\\Spotify.csproj|solutionrelative:spotify\\controllers\\playlistscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8BFB462-2D3F-408D-831C-6C38C0B4C111}|Spotify\\Spotify.csproj|c:\\users\\leodo\\documents\\github\\spotify\\spotify\\controllers\\musicascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8BFB462-2D3F-408D-831C-6C38C0B4C111}|Spotify\\Spotify.csproj|solutionrelative:spotify\\controllers\\musicascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8BFB462-2D3F-408D-831C-6C38C0B4C111}|Spotify\\Spotify.csproj|c:\\users\\leodo\\documents\\github\\spotify\\spotify\\data\\spotifydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8BFB462-2D3F-408D-831C-6C38C0B4C111}|Spotify\\Spotify.csproj|solutionrelative:spotify\\data\\spotifydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MusicasController.cs",
+              "DocumentMoniker": "C:\\Users\\leodo\\Documents\\GitHub\\Spotify\\Spotify\\Controllers\\MusicasController.cs",
+              "RelativeDocumentMoniker": "Spotify\\Controllers\\MusicasController.cs",
+              "ToolTip": "C:\\Users\\leodo\\Documents\\GitHub\\Spotify\\Spotify\\Controllers\\MusicasController.cs",
+              "RelativeToolTip": "Spotify\\Controllers\\MusicasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T18:15:54.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlaylistsController.cs",
+              "DocumentMoniker": "C:\\Users\\leodo\\Documents\\GitHub\\Spotify\\Spotify\\Controllers\\PlaylistsController.cs",
+              "RelativeDocumentMoniker": "Spotify\\Controllers\\PlaylistsController.cs",
+              "ToolTip": "C:\\Users\\leodo\\Documents\\GitHub\\Spotify\\Spotify\\Controllers\\PlaylistsController.cs",
+              "RelativeToolTip": "Spotify\\Controllers\\PlaylistsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T18:15:19.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\leodo\\Documents\\GitHub\\Spotify\\Spotify\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "Spotify\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\leodo\\Documents\\GitHub\\Spotify\\Spotify\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "Spotify\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T18:14:09.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\leodo\\Documents\\GitHub\\Spotify\\Spotify\\Program.cs",
+              "RelativeDocumentMoniker": "Spotify\\Program.cs",
+              "ToolTip": "C:\\Users\\leodo\\Documents\\GitHub\\Spotify\\Spotify\\Program.cs",
+              "RelativeToolTip": "Spotify\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T17:46:42.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SpotifyDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\leodo\\Documents\\GitHub\\Spotify\\Spotify\\Data\\SpotifyDbContext.cs",
+              "RelativeDocumentMoniker": "Spotify\\Data\\SpotifyDbContext.cs",
+              "ToolTip": "C:\\Users\\leodo\\Documents\\GitHub\\Spotify\\Spotify\\Data\\SpotifyDbContext.cs",
+              "RelativeToolTip": "Spotify\\Data\\SpotifyDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T17:31:59.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Musica.cs",
+              "DocumentMoniker": "C:\\Users\\leodo\\Documents\\GitHub\\Spotify\\Spotify\\Models\\Musica.cs",
+              "RelativeDocumentMoniker": "Spotify\\Models\\Musica.cs",
+              "ToolTip": "C:\\Users\\leodo\\Documents\\GitHub\\Spotify\\Spotify\\Models\\Musica.cs",
+              "RelativeToolTip": "Spotify\\Models\\Musica.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:26:06.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Playlist.cs",
+              "DocumentMoniker": "C:\\Users\\leodo\\Documents\\GitHub\\Spotify\\Spotify\\Models\\Playlist.cs",
+              "RelativeDocumentMoniker": "Spotify\\Models\\Playlist.cs",
+              "ToolTip": "C:\\Users\\leodo\\Documents\\GitHub\\Spotify\\Spotify\\Models\\Playlist.cs",
+              "RelativeToolTip": "Spotify\\Models\\Playlist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:21:50.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\leodo\\Documents\\GitHub\\Spotify\\Spotify\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Spotify\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\leodo\\Documents\\GitHub\\Spotify\\Spotify\\Models\\Usuario.cs",
+              "RelativeToolTip": "Spotify\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:16:26.272Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
