@@ -1,5 +1,21 @@
 [
   {
+    "ContainingType": "Spotify.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "login",
+        "Type": "Spotify.DTOs.LoginDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "Spotify.Controllers.MusicasController",
     "Method": "GetMusicas",
     "RelativePath": "api/Musicas",

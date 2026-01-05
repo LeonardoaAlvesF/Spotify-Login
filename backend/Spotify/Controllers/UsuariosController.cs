@@ -78,10 +78,28 @@ namespace Spotify.Controllers
         [HttpPost]
         public async Task<ActionResult<Usuario>> PostUsuario(Usuario usuario)
         {
+            bool usuarioExiste = await _context.Usuarios
+       .AnyAsync(u => u.Email == usuario.Email || u.Nome == usuario.Nome);
+            bool nomeExiste = await _context.Usuarios
+        .AnyAsync(u => u.Nome == usuario.Nome);
+
+            // Se existir, retorna erro
+            if (usuarioExiste || nomeExiste)
+            {
+                return BadRequest(new
+                {
+                    erro = "USUARIO_EXISTENTE",
+                    mensagem = usuarioExiste && nomeExiste
+                        ? "Nome e email já estão cadastrados"
+                        : usuarioExiste
+                            ? "Email já está cadastrado"
+                            : "Nome já está cadastrado"
+                });
+            }
             _context.Usuarios.Add(usuario);
             await _context.SaveChangesAsync();
 
-            return CreatedAtAction("GetUsuario", new { id = usuario.IdUsuario }, usuario);
+            return Ok(new { mensagem = "Usuário cadastrado com sucesso" });
         }
 
         // DELETE: api/Usuarios/5

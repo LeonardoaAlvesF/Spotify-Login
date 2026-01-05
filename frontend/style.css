@@ -1,0 +1,305 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+body {
+    background-color: #121212;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    height: 50px;
+    background-color: black;
+    color: white;
+
+    svg {
+        height: 30px;
+        width: 30px;
+        margin: 7px;
+        margin-right: 0.7%;
+    }
+}
+
+header {
+    display: flex;
+    justify-content: right;
+    flex-direction: row;
+    width: 100%;
+    height: 94.4vh;
+}
+
+.left-header {
+    display: flex;
+    width: 50%;
+    height: 90%;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-content {
+    display: flex;
+    flex-direction: column;
+    color: white;
+
+    h1 {
+        margin-bottom: 25px;
+        font-size: 45px;
+    }
+
+    #email {
+        margin-bottom: 30px;
+    }
+
+    input {
+        margin-top: 15px;
+        height: 28px;
+        width: 200%;
+        border-radius: 5px;
+        border: none;
+        padding: 5px;
+        background-color: #181818;
+        color: white;
+        outline: 1px solid white;
+
+        &:focus {
+            outline-offset: 2px;
+            outline-color: #1DB954;
+            color: #b3b3b3;
+        }
+    }
+
+    button {
+        margin-top: 30px;
+        height: 35px;
+        width: 100%;
+        border: none;
+        border-radius: 20px;
+        background-color: #1DB954;
+        color: black;
+        font-weight: bold;
+        cursor: pointer;
+
+        &:hover {
+            background-color: #1ed760;
+        }
+    }
+
+    p {
+        margin-top: 4px;
+        font-size: 15px;
+    }
+
+    a {
+        margin-top: 15px;
+        font-size: 14px;
+        color: #b3b3b3;
+        text-decoration: none;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}
+
+.right-header {
+    background-image: url(\img/fundo_retorspectva.png);
+    width: 55%;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-position: 45% 40%;
+    filter: brightness(0.8);
+    mask-image: linear-gradient(to left, white, transparent);
+    -webkit-mask-image: linear-gradient(to left, white, transparent);
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.modal.ativo {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-content {
+    background-color: #121212;
+    width: 50%;
+    height: 100%;
+    padding: 13% 12%;
+    animation: slideInFromLeft 0.5s ease;
+    position: relative;
+    border-right: 1px solid #282828;
+    overflow-y: auto;
+}
+
+@keyframes slideInFromLeft {
+    from {
+        transform: translateX(-100%);
+    }
+
+    to {
+        transform: translateX(0);
+    }
+}
+
+.close-modal {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+    transition: color 0.2s;
+
+    &:hover {
+        color: #1DB954;
+    }
+}
+
+.modal-form {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    width: 400px;
+    margin-top: 30px;
+
+    h1 {
+        margin-bottom: 25px;
+        font-size: 45px;
+    }
+
+    input {
+        margin-top: 15px;
+        margin-bottom: 10px;
+        height: 28px;
+        width: 90%;
+        border-radius: 5px;
+        border: none;
+        padding: 5px;
+        background-color: #181818;
+        color: white;
+        outline: 1px solid white;
+        transition: outline-color 0.2s;
+
+        &:focus {
+            outline-offset: 2px;
+            outline-color: #1DB954;
+            color: #b3b3b3;
+        }
+    }
+
+    button {
+        margin-top: 30px;
+        width: 45%;
+        height: 35px;
+        border: none;
+        border-radius: 20px;
+        background-color: #1DB954;
+        color: black;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background-color 0.2s;
+
+        &:hover {
+            background-color: #1ed760;
+        }
+    }
+
+    p {
+        margin-top: 4px;
+        font-size: 15px;
+        color: #1db954;
+    }
+
+    a {
+        margin-top: 15px;
+        font-size: 14px;
+        color: #b3b3b3;
+        text-decoration: none;
+        transition: text-decoration 0.2s;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+}
+
+@media (max-width: 1300px) {
+    header {
+        height: 92vh;
+    }
+
+    .form-content {
+        input {
+            width: 180%;
+            height: 25px;
+        }
+
+        h1 {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        button {
+            height: 28px;
+            width: 80%;
+            margin-top: 25px;
+        }
+
+        #email {
+            margin-bottom: 20px;
+        }
+
+        a {
+            font-size: 13px;
+        }
+    }
+
+    .modal-form {
+        width: 300px;
+
+        h1 {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        input {
+            width: 120%;
+            height: 25px;
+        }
+
+        button {
+            height: 28px;
+            width: 50%;
+            margin-top: 25px;
+        }
+
+        a {
+            font-size: 13px;
+        }
+    }
+
+    .modal-content {
+        padding: 8% 13%;
+    }
+
+}
