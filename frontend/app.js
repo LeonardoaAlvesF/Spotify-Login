@@ -61,8 +61,6 @@ async function login(){
 }
 
 
-
-
 // Funções do Modal
 function abrirModal(event) {
     event.preventDefault();
@@ -92,10 +90,7 @@ document.addEventListener("DOMContentLoaded", function() {
 });
 
 
-
-
-
-
+// Cadastro de usuário
 async function cadastro() {
     const nomeC = document.getElementById("nomeC").value;
     const emailC = document.getElementById("emailC").value;
@@ -129,3 +124,16 @@ async function cadastro() {
 }
 
 }
+// Busca o usuário salvo no login
+const usuarioLogado = JSON.parse(localStorage.getItem("usuarioLogado"));
+
+// Verifica se existe usuário logado
+if (usuarioLogado) {
+    // Coloca o nome dentro do span
+    document.getElementById("name-user").innerText = usuarioLogado.nome;
+}
+
+
+
+
+

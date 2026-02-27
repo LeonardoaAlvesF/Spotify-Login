@@ -27,6 +27,7 @@ O projeto foi desenvolvido com foco em **aprendizado**, **organização de códi
 
 ## 📂 Estrutura do Projeto
 
+```
 Spotify
 ├── backend/
 │   ├── Controllers
@@ -58,6 +59,7 @@ Spotify
 │   └── img/ (Imagens, como ícone do Spotify)
 ├── README.md
 └── RUN.md (Instruções adicionais para execução)
+```
 
 ---
 

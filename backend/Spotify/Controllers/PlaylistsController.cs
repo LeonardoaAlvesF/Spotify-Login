@@ -76,13 +76,27 @@ namespace Spotify.Controllers
         // POST: api/Playlists
         // To protect from overposting attacks, see https://go.microsoft.com/fwlink/?linkid=2123754
         [HttpPost]
-        public async Task<ActionResult<Playlist>> PostPlaylist(Playlist playlist)
+        public async Task<IActionResult> PostPlaylist(CriarPlaylistDto dto)
         {
+            var usuarioExiste = await _context.Usuarios
+                .AnyAsync(u => u.IdUsuario == dto.IdUsuario);
+
+            if (!usuarioExiste)
+                return BadRequest("Usuário não existe.");
+
+            var playlist = new Playlist
+            {
+                PlaylistNome = dto.PlaylistNome,
+                IdUsuario = dto.IdUsuario,
+                DataCriacao = DateTime.Now
+            };
+
             _context.Playlists.Add(playlist);
             await _context.SaveChangesAsync();
 
-            return CreatedAtAction("GetPlaylist", new { id = playlist.IdPlaylist }, playlist);
+            return Ok(playlist);
         }
+
 
         // DELETE: api/Playlists/5
         [HttpDelete("{id}")]

@@ -10,13 +10,14 @@ public class Playlist
 {
     [Key]
     public int IdPlaylist { get; set; }
-
     public string PlaylistNome { get; set; }
+
     public DateTime DataCriacao { get; set; } = DateTime.Now;
+
+    public int IdUsuario { get; set; }
+    
     [JsonIgnore]
-    public int? IdUsuario { get; set; }
-    [JsonIgnore]
-    public Usuario? Usuario { get; set; }
+    public Usuario Usuario { get; set; }
     [JsonIgnore]
     public ICollection<Musica>? Musicas { get; set; }
 }

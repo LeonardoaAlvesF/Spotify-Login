@@ -1,0 +1,232 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+body {
+    background-color: #121212;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    height: 50px;
+    background-color: black;
+    color: white;
+
+    svg {
+        height: 30px;
+        width: 30px;
+        margin: 7px;
+        margin-right: 0.7%;
+    }
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    width: 100%;
+    height: 92vh;
+    background-color: #000000;
+    padding: 10px 10px;
+    gap: 15px;
+}
+
+.left-menu {
+    display: flex;
+    flex-direction: column;
+    width: 25%;
+    height: 100%;
+    background-color: #121212;
+    border-radius: 15px;
+    color: white;
+
+    div {
+        margin: 30px 30px;
+        font-size: 20px;
+    }
+
+    h2 {
+        font-size: 35px;
+    }
+}
+
+.playlists-list {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 60%;
+    margin-top: 10%;
+    gap: 12%;
+
+    li {
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+        width: 100%;
+        background-color: #181818;
+        border-radius: 5px;
+
+        img {
+            width: 40px;
+            margin: 5px;
+            margin-right: 10px;
+            height: 40px;
+            border-radius: 5px;
+        }
+
+        &:hover {
+            color: #1DB954;
+            background-color: #181818a1;
+        }
+    }
+}
+
+.main-menu {
+    display: flex;
+    flex-direction: column;
+    width: 75%;
+    height: 100%;
+
+    align-items: center;
+    background: linear-gradient(to top, #000000 0%, #040404 20%, #080808 40%, #0C0C0C 60%, #101010 80%, #121212 100%);
+    border-radius: 15px;
+
+    nav {
+        display: flex;
+        justify-content: right;
+        background-color: transparent;
+        width: 95%;
+        height: 15%;
+
+        button {
+            background-color: #21ed68;
+            color: black;
+            border: none;
+            padding: 8px 15px;
+            margin: 10px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 700;
+
+            &:hover {
+                background-color: #1DB954;
+            }
+        }
+
+    }
+
+    header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 95%;
+        height: 80%;
+    }
+
+    h2 {
+        align-self: flex-start;
+        font-size: 27px;
+        margin-left: 25px;
+        color: white;
+    }
+}
+
+.grid-musicas {
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 24px;
+    color: white;
+    padding: 20px;
+}
+
+.card-musica {
+    display: flex;
+    flex-direction: column;
+    padding: 12px;
+    border-radius: 8px;
+    transition: background 0.3s ease;
+    cursor: pointer;
+
+    &:hover {
+        background-color: #181818;
+    }
+
+    &:hover .play-button button {
+        opacity: 1;
+        transition: opacity 0.3s ease;
+    }
+
+    img {
+        align-self: center;
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        border-radius: 6px;
+        margin-bottom: 12px;
+    }
+
+    h3 {
+        font-size: 16px;
+        font-weight: 500;
+        margin: 0 0 8px 0;
+    }
+
+    p {
+        font-size: 14px;
+        color: #b3b3b3;
+        margin: 0;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+}
+
+.play-button {
+    display: flex;
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    justify-content: flex-end;
+    align-items: flex-end;
+
+    button {
+        width: 40px;
+        height: 40px;
+        border: none;
+        cursor: pointer;
+        background-color: #21ed68;
+        border-radius: 50%;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+
+        &:hover {
+            background-color: #1DB954;
+            transition: ease-in-out 0.5s;
+        }
+
+        svg {
+            margin: 10px;
+            width: 20px;
+            height: 20px;
+        }
+    }
+
+}
+
+@media (max-width: 1300px) {
+    .left-menu {
+        div {
+            margin: 20px 30px;
+            font-size: 15px;
+        }
+
+        h2 {
+            font-size: 25px;
+        }
+    }
+}

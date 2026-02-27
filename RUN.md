@@ -14,7 +14,7 @@
 Se ainda não clonou o repositório:
 
 ```
-git clone https://github.com/LeonardoaAlvesF/Spotify.git
+git clone https://github.com/LeonardoaAlvesF/Spotify-Login.git
 cd Spotify
 ```
 
